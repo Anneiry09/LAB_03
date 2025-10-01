@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab03-01", "Lab03-01\Lab03-01.csproj", "{410058A4-DFB4-42F9-B629-2E4197443675}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab03-02", "Lab03-02\Lab03-02.csproj", "{9571C4EA-D6F7-4493-BCD4-7A6C7B87D19B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab03-03", "Lab03-03\Lab03-03.csproj", "{26FC0F7C-0775-4616-B466-B41C79146E07}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{410058A4-DFB4-42F9-B629-2E4197443675}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{410058A4-DFB4-42F9-B629-2E4197443675}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{410058A4-DFB4-42F9-B629-2E4197443675}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{410058A4-DFB4-42F9-B629-2E4197443675}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9571C4EA-D6F7-4493-BCD4-7A6C7B87D19B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9571C4EA-D6F7-4493-BCD4-7A6C7B87D19B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9571C4EA-D6F7-4493-BCD4-7A6C7B87D19B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9571C4EA-D6F7-4493-BCD4-7A6C7B87D19B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26FC0F7C-0775-4616-B466-B41C79146E07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26FC0F7C-0775-4616-B466-B41C79146E07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26FC0F7C-0775-4616-B466-B41C79146E07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26FC0F7C-0775-4616-B466-B41C79146E07}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {88451C1B-7D00-4F44-BF3D-A1A528726267}
+	EndGlobalSection
+EndGlobal
